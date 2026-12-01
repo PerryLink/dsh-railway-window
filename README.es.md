@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-railway-window-hero-en-dark.webp">
-  <img src="docs/assets/dsh-railway-window-hero-en-light.webp" width="100%" alt="dsh-railway-window: a la izquierda el nombre del plugin y sus frases de valor; a la derecha un registro de ventanas de trabajo — ventana 1 de 09:00 a 11:00, 0,0833 días, 120 solicitados y 120 aprobados — y debajo una vía de ocupación con la aritmética 2 h = 0,0833 d, y las tarjetas RW-001 (contenido de trabajo y número de orden vacíos) y RW-005 (vocabulario de tipos sin configurar, pasa a skipped); la línea de informe muestra 1 diferencia y 1 comprobación no ejecutada, y el dictamen queda en el revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-light.webp" width="100%" alt="dsh-railway-window: a la izquierda el nombre del plugin y sus frases de valor; a la derecha un registro de ventanas de trabajo — ventana 1 de 09:00 a 11:00, 0,0833 días, 120 solicitados y 120 aprobados — y debajo una vía de ocupación con la aritmética 2 h = 0,0833 d, y las tarjetas RW-001 (contenido de trabajo y número de orden vacíos) y RW-005 (vocabulario de tipos sin configurar, pasa a skipped); la línea de informe muestra 1 diferencia y 1 comprobación no ejecutada, y el dictamen queda en el revisor">
 </picture>
 
 # dsh-railway-window
@@ -57,11 +57,11 @@ registro (JSON / YAML)──railway_window──▶ rules/railway-window.yaml
 La herramienta es `railway_window`; el material llega por una ruta `file` o directamente como texto `material` en línea. Todo el cálculo ocurre en el host: sin red y sin llamada al modelo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-railway-window-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-railway-window-flow-v5-light.svg" width="100%" alt="dsh-railway-window, estructura: la columna izquierda es la puerta de material — file o material, y la capa de lectura exige al menos uno de windowNo / startAt / endAt / workContent, o da error; la columna central es el paquete de reglas ya validado, RW-001..RW-007 en orden, cada una con su tope de gravedad y los campos que lee, y RW-005 con el vocabulario vacío que salta por defecto; la columna derecha tiene los dos canales issues[] (fila + columna + found/expected/fix) y skipped[] (id de regla + motivo), unidos en la tarjeta de informe (summary / issueCount / skippedCount / aviso), y el dictamen queda en el revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-flow-v5-light.svg" width="100%" alt="dsh-railway-window, estructura: la columna izquierda es la puerta de material — file o material, y la capa de lectura exige al menos uno de windowNo / startAt / endAt / workContent, o da error; la columna central es el paquete de reglas ya validado, RW-001..RW-007 en orden, cada una con su tope de gravedad y los campos que lee, y RW-005 con el vocabulario vacío que salta por defecto; la columna derecha tiene los dos canales issues[] (fila + columna + found/expected/fix) y skipped[] (id de regla + motivo), unidos en la tarjeta de informe (summary / issueCount / skippedCount / aviso), y el dictamen queda en el revisor">
 </picture>
 
-![dsh-railway-window: ejecución real de terminal](docs/assets/dsh-railway-window-demo.gif)
+![dsh-railway-window: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
