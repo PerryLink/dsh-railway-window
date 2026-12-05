@@ -11,7 +11,7 @@
 
 Um verificador DSH para despachantes de obra ferroviária e responsáveis de obra: lê o cabeçalho do dia mais uma linha por janela e aplica sete verificações de tempo e aritmética, indicando apenas as diferenças que consegue apontar dentro do próprio material, sem juízo de conformidade nem atribuição de responsabilidade.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
