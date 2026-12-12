@@ -7,13 +7,13 @@
 
 # dsh-railway-window
 
-Current version `0.2.14`.
+Current version `0.2.15`.
 
 **List, in one pass, every row and column of a railway work-window register that does not add up — the verdict stays with the reviewer.**
 
 A DSH checker for railway construction dispatchers and site managers: it reads the day's header plus one row per work window and applies seven time and arithmetic checks, reporting only differences it can point to inside the material itself — no compliance verdict, no liability finding.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
