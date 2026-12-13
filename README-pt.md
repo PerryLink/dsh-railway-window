@@ -61,9 +61,9 @@ A ferramenta é `railway_window`; o material chega por um caminho `file` ou dire
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-flow-v5-light.svg" width="100%" alt="dsh-railway-window, estrutura: a coluna esquerda é a porta de material — file ou material, e a camada de leitura exige pelo menos um de windowNo / startAt / endAt / workContent, senão dá erro; a coluna central é o pacote de regras já validado, RW-001..RW-007 por ordem, cada uma com o seu teto de gravidade e os campos que lê, e RW-005 com o vocabulário vazio que salta por omissão; a coluna direita tem os dois canais issues[] (linha + coluna + found/expected/fix) e skipped[] (id da regra + motivo), unidos no cartão de relatório (summary / issueCount / skippedCount / aviso), e o parecer fica com o revisor">
 </picture>
 
-![dsh-railway-window: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-demo.gif)
+![dsh-railway-window: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 
@@ -140,7 +140,7 @@ Pesquise «Professional Document Check Suite» no WorkBuddy / Coze (o conjunto c
 
 ## Uma saída real
 
-A saída seguinte é uma execução real deste plugin contra o seu próprio fixture de teste `RW-001`, não uma simulação. O pacote de regras não inventa citações, por isso cada achado nomeia a cláusula aplicada e regista que o seu texto não foi obtido desta vez.
+A saída seguinte é uma mockup ilustrativo (saída real renderizada) deste plugin contra o seu próprio fixture de teste `RW-001`, não uma simulação. O pacote de regras não inventa citações, por isso cada achado nomeia a cláusula aplicada e regista que o seu texto não foi obtido desta vez.
 
 **Ferramenta** `railway_window`
 

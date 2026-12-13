@@ -7,7 +7,7 @@
 
 # dsh-railway-window
 
-Current version `0.2.16`.
+Current version `0.2.17`.
 
 **List, in one pass, every row and column of a railway work-window register that does not add up — the verdict stays with the reviewer.**
 
@@ -63,9 +63,9 @@ The tool is `railway_window`; the material comes from a `file` path or directly 
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-flow-v5-light.svg" width="100%" alt="dsh-railway-window structure: the left bay is the material gate — file or material, with the reader requiring at least one of windowNo / startAt / endAt / workContent (otherwise it errors); the middle bay is the validated rule pack, RW-001..RW-007 in order, each with its severity cap and the fields it reads, and RW-005 shipping an empty vocabulary so it skips by default; the right bay holds the two channels issues[] (row + field + found/expected/fix) and skipped[] (rule id + reason), merged into the report card (summary / issueCount / skippedCount / disclaimer), with the verdict left to the reviewer">
 </picture>
 
-![dsh-railway-window: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-demo.gif)
+![dsh-railway-window: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 ## Three-step setup
 
