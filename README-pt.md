@@ -68,7 +68,7 @@ A ferramenta é `railway_window`; o material chega por um caminho `file` ou dire
 
 ## Instalação em três passos
 
-1. **Instalar** (escolha um canal; o npm tem `0.2.11`):
+1. **Instalar** (escolha um canal; atraso de publicação no npm: latest do registry=0.2.12 (em 2026-12-14); a versão local 0.2.18 está publicada como GitHub Release, pendente da recuperação do canal npm):
 
    ```sh
    # canal git (main mais recente)

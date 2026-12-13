@@ -68,7 +68,7 @@ The tool is `railway_window`; the material comes from a `file` path or directly 
 
 ## Three-step setup
 
-1. **Install** (pick one channel; npm has `0.2.11`):
+1. **Install** (pick one channel; npm release lag: registry latest=0.2.12 (as of 2026-12-14); local version 0.2.18 is published as a GitHub Release, npm channel follow-up pending):
 
    ```sh
    # git channel (latest main)

@@ -68,7 +68,7 @@ dsh plugin --profile <name> add dsh-railway-window
 
 ## 三步上手
 
-1. **安装**（三选一；npm 已发布 `0.2.11`）：
+1. **安装**（三选一；npm 发布滞后：registry latest=0.2.12，截至 2026-12-14；本地版本 0.2.18 已发布 GitHub Release，待 npm 通道恢复后跟进）：
 
    ```sh
    # git 通道（最新 main）
