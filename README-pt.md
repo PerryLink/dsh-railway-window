@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-light.webp" width="100%" alt="dsh-railway-window: à esquerda o nome do plugin e as suas frases de valor; à direita um registo de janelas de trabalho — janela 1 das 09:00 às 11:00, 0,0833 dias, 120 solicitados e 120 aprovados — e abaixo uma via de ocupação com a aritmética 2 h = 0,0833 d, e os cartões RW-001 (conteúdo de trabalho e número de ordem vazios) e RW-005 (vocabulário de tipos por configurar, passa a skipped); a linha de relatório mostra 1 diferença e 1 verificação não executada, e o parecer fica com o revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-railway-window: a chamada railway_window expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de verificação do livro de janelas (totais: 0 erros · 1 aviso · 0 referências; RW-001 linha 1 tem workContent e permitNo vazios, citado apenas como inferência de princípio; RW-005 fica de fora porque os valores do tipo de janela não estão configurados)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>railway_window</code> — o caminho absoluto do livro de janelas de amostra como entrada e o relatório Markdown real da ferramenta como saída (totais: 0 erros · 1 aviso · 0 referências; RW-001: a linha 1 tem workContent e permitNo vazios, citado apenas como inferência de princípio; RW-005: valores do tipo de janela não configurados, na lista de omitidas). A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-railway-window
+
+Versão atual `0.2.18`.
 
 **Liste de uma vez cada linha e cada coluna do registo de janelas de trabalho ferroviário que não fecha — a conclusão fica com o revisor.**
 
@@ -375,6 +376,8 @@ pnpm run check:readmes    # consistência dos README chinês e inglês
 pnpm run check:citations
 node ../scripts/sync-shared.mjs dsh-railway-window   # atualizar src/shared
 ```
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-railway-window-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md); os spec / fixtures / facts / asserções deste lote estão arquivados em `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/`). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 O último comando `sync-shared` copia o kit partilhado de `../_shared` para `src/shared/`; volte a executá-lo após cada alteração partilhada. As imagens do README são geradas por programa por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para o banner hero, SVG escrito à mão para o diagrama; pares claro/escuro e hero em chinês e inglês) e podem ser executadas de novo: `python scripts/gen-readme-assets.py`.
 

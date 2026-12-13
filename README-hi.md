@@ -1,11 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-en-light.webp" width="100%" alt="dsh-railway-window: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर कार्य-विंडो रजिस्टर — विंडो 1, 09:00 से 11:00, 0.0833 दिन, 120 आवेदित और 120 स्वीकृत — समय-पट्टी और 2 h = 0.0833 d के हिसाब के साथ, फिर RW-001 (कार्य-सामग्री और आदेश क्रमांक खाली) और RW-005 (प्रकार-शब्दावली कॉन्फ़िगर नहीं, skipped) कार्ड; रिपोर्ट पंक्ति: 1 अंतर, 1 जाँच नहीं चली — निर्णय समीक्षक का">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-tool-card-2026-12-13.png" width="100%" alt="dsh-railway-window का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में railway_window कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और विंडो-लेजर जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; RW-001 पंक्ति 1 में workContent और permitNo दोनों खाली हैं, केवल सिद्धांत-स्तरीय अनुमान के रूप में उद्धृत; RW-005 विंडो-प्रकार मान कॉन्फ़िगर न होने से छोड़ा गया)">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>railway_window</code> टूल-परिणाम का Web UI रेंडर — इनपुट में नमूना विंडो-लेजर का निरपेक्ष पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; RW-001: पंक्ति 1 में workContent और permitNo दोनों खाली, केवल सिद्धांत-स्तरीय अनुमान; RW-005: विंडो-प्रकार मान कॉन्फ़िगर नहीं, छोड़ी गई सूची में)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-railway-window
+
+वर्तमान संस्करण `0.2.18`।
 
 **रेलवे कार्य-विंडो रजिस्टर की हर वह पंक्ति और स्तंभ एक ही बार में सूचीबद्ध करें जो मेल नहीं खाती — अंतिम निर्णय समीक्षक का।**
 
@@ -374,6 +375,8 @@ pnpm run check:readmes    # चीनी/अंग्रेज़ी README क�
 pnpm run check:citations
 node ../scripts/sync-shared.mjs dsh-railway-window   # src/shared ताज़ा करें
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-railway-window-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md); इस बैच के spec / fixture / facts / एसेर्शन `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/` में संग्रहीत हैं)। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 अंतिम `sync-shared` कमांड `../_shared` का साझा किट `src/shared/` में कॉपी करता है; हर साझा बदलाव के बाद इसे दोबारा चलाएँ। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से कार्यक्रम द्वारा बनती हैं (hero बैनर Pillow से, संरचना आरेख हाथ से लिखे SVG से; हल्का/गहरा जोड़ा और hero चीनी/अंग्रेज़ी में) और दोबारा चलाई जा सकती हैं: `python scripts/gen-readme-assets.py`।
 

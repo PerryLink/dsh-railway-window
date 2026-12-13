@@ -16,5 +16,46 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright; batch-R evidence is archived under 00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-railway-window-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T13:20:31.893Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-railway-window-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/toolview-railway-window-20261213/session.v4.jsonl",
+      "tool": "railway_window",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/spec-dsh-railway-window.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-r/scripts/capture-real-v3.mjs <token-url-file> toolview-railway-window-20261213 railway_window docs/assets/dsh-railway-window-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"railway_window\"]",
+        "card_state_ok": "[data-tool=\"railway_window\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"railway_window\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"railway_window\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"railway_window\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-railway-window 检查结果\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"`RW-001` [第1行 · 字段 workContent] 第 1 行 workContent、permitNo 都为空\" and its principle-level basis line",
+        "output contains \"以下 1 项检查未执行\" and \"`RW-005`：规则库未配置 values\" plus the disclaimer",
+        "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+      ],
+      "image_sha256": "91fa60a0667ca1b4979951f4d9ba8b16f80242a2e5b32b94cdaf15b13a93cb2d",
+      "image_bytes": 105098,
+      "alt": "dsh-railway-window real tool-result card: the railway_window call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real window-ledger check report (totals: 0 errors · 1 warning · 0 references; RW-001 row 1 has both workContent and permitNo empty, cited only as a principle-level inference; RW-005 is skipped because the window-type values are not configured)",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the railway_window tool result from a fixture session built with the plugin's real output on samples/quickstart/input/RW-001-unsafe.json (1 warning: RW-001 row 1 has both workContent and permitNo empty, cited only as a principle-level inference; RW-005 skipped because the window-type values are not configured). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-railway-window-tool-card-2026-12-13.png"
 }

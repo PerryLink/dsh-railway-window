@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-hero-zh-light.webp" width="100%" alt="dsh-railway-window 配图：左列是插件名与价值句；右侧是一份天窗台账——1 号天窗 09:00 到 11:00、时长 0.0833 天、申请与批准都是 120，下方是时间窗轨道与 2 h = 0.0833 天的算式，以及 RW-001（作业内容与施工命令号都为空）和 RW-005（类型取值未配置、进 skipped）两张卡片；底部报告行：1 条差异、1 条未执行，结论留给审核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-railway-window/main/docs/assets/dsh-railway-window-tool-card-2026-12-13.png" width="100%" alt="dsh-railway-window 真实工具结果卡片：DeepSeek Harness Web UI 中 railway_window 工具调用展开后的输入参数与工具真实返回的天窗台账核对报告（统计：错误 0 · 提示 1 · 参考 0；RW-001 第 1 行「作业内容」与「施工命令号」都为空，依据仅为原则性条款推论；RW-005 因窗口类型取值未配置进入未执行清单）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>railway_window</code> 工具结果的真实渲染——输入是样例天窗台账的绝对路径，输出是工具真实返回的 Markdown 核对报告（统计：错误 0 · 提示 1 · 参考 0；RW-001：第 1 行「作业内容」与「施工命令号」都为空，依据仅为原则性条款推论；RW-005：窗口类型取值未配置，进入未执行清单）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-railway-window
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **一次列清铁路施工天窗台账里「哪一行、哪一栏、差什么」——结论留给审核人。**
 
@@ -362,6 +361,8 @@ pnpm run check:readmes    # 中英 README 一致性
 pnpm run check:citations
 node ../scripts/sync-shared.mjs dsh-railway-window   # 刷新 src/shared
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-railway-window-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)，本批 spec / fixture / facts / 断言归档在 `00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-r/`）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 最后的 `sync-shared` 命令把 `../_shared` 的共享件同步进 `src/shared/`；每次改动共享件后都要重跑。配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（hero 横幅用 Pillow 画、结构图用手写 SVG 画，各出深浅双版，hero 另有中英两套），可重复执行：`python scripts/gen-readme-assets.py`。
 
