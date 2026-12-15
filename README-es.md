@@ -6,7 +6,7 @@
 
 # dsh-railway-window
 
-Versión actual `0.2.18`.
+Versión actual `0.2.19`.
 
 **Enumere de una vez cada fila y cada columna del registro de ventanas de trabajo ferroviario que no cuadra: el dictamen queda en manos del revisor.**
 
@@ -68,7 +68,7 @@ La herramienta es `railway_window`; el material llega por una ruta `file` o dire
 
 ## Instalación en tres pasos
 
-1. **Instalar** (elija un canal; retraso de publicación en npm: latest del registry=0.2.12 (a 2026-12-14); la versión local 0.2.18 está publicada como GitHub Release, pendiente de la recuperación del canal npm):
+1. **Instalar** (elija un canal; retraso de publicación en npm: latest del registry=0.2.12 (a 2026-12-14); la versión local 0.2.19 está publicada como GitHub Release, pendiente de la recuperación del canal npm):
 
    ```sh
    # canal git (última main)

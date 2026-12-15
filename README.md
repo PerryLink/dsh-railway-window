@@ -6,7 +6,7 @@
 
 # dsh-railway-window
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **一次列清铁路施工天窗台账里「哪一行、哪一栏、差什么」——结论留给审核人。**
 
@@ -68,7 +68,7 @@ dsh plugin --profile <name> add dsh-railway-window
 
 ## 三步上手
 
-1. **安装**（三选一；npm 发布滞后：registry latest=0.2.12，截至 2026-12-14；本地版本 0.2.18 已发布 GitHub Release，待 npm 通道恢复后跟进）：
+1. **安装**（三选一；npm 发布滞后：registry latest=0.2.12，截至 2026-12-14；本地版本 0.2.19 已发布 GitHub Release，待 npm 通道恢复后跟进）：
 
    ```sh
    # git 通道（最新 main）
