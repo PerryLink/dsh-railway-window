@@ -6,13 +6,13 @@
 
 # dsh-railway-window
 
-Current version `0.2.19`.
+Current version `0.2.20`.
 
 **List, in one pass, every row and column of a railway work-window register that does not add up — the verdict stays with the reviewer.**
 
 A DSH checker for railway construction dispatchers and site managers: it reads the day's header plus one row per work window and applies seven time and arithmetic checks, reporting only differences it can point to inside the material itself — no compliance verdict, no liability finding.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -68,7 +68,7 @@ The tool is `railway_window`; the material comes from a `file` path or directly 
 
 ## Three-step setup
 
-1. **Install** (pick one channel; npm release lag: registry latest=0.2.12 (as of 2026-12-14); local version 0.2.19 is published as a GitHub Release, npm channel follow-up pending):
+1. **Install** (pick one channel; npm release lag: registry latest=0.2.12 (as of 2026-12-14); local version 0.2.20 is published as a GitHub Release, npm channel follow-up pending):
 
    ```sh
    # git channel (latest main)

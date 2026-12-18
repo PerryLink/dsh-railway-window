@@ -6,13 +6,13 @@
 
 # dsh-railway-window
 
-Versión actual `0.2.19`.
+Versión actual `0.2.20`.
 
 **Enumere de una vez cada fila y cada columna del registro de ventanas de trabajo ferroviario que no cuadra: el dictamen queda en manos del revisor.**
 
 Un verificador DSH para despachadores de obra ferroviaria y responsables de sitio: lee la cabecera del día más una fila por ventana y aplica siete comprobaciones de tiempo y aritmética, informando solo de las diferencias que puede señalar dentro del propio material, sin dictamen de cumplimiento ni atribución de responsabilidad.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -68,7 +68,7 @@ La herramienta es `railway_window`; el material llega por una ruta `file` o dire
 
 ## Instalación en tres pasos
 
-1. **Instalar** (elija un canal; retraso de publicación en npm: latest del registry=0.2.12 (a 2026-12-14); la versión local 0.2.19 está publicada como GitHub Release, pendiente de la recuperación del canal npm):
+1. **Instalar** (elija un canal; retraso de publicación en npm: latest del registry=0.2.12 (a 2026-12-14); la versión local 0.2.20 está publicada como GitHub Release, pendiente de la recuperación del canal npm):
 
    ```sh
    # canal git (última main)
