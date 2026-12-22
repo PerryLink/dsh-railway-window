@@ -1,7 +1,7 @@
 {
   "name": "dsh-railway-window",
   "version": "0.2.22",
-  "description": "铁路施工天窗台账核对（按时间窗、时长算术与命令号核对台账自洽，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness 铁路施工天窗台账离线核对插件，校验作业内容与命令号、起止时序、时长算术、天窗编号唯一性与表头元数据",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-railway-window-tool-card-2026-12-13.png",
     "samples",
@@ -63,11 +64,12 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
     "cordis",
-    "railway",
-    "window"
+    "railway-window",
+    "construction-schedule",
+    "ledger-check",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
