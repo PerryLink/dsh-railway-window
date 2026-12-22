@@ -1,6 +1,6 @@
 {
   "name": "dsh-railway-window",
-  "version": "0.2.22",
+  "version": "0.2.23",
   "description": "DeepSeek Harness 铁路施工天窗台账离线核对插件，校验作业内容与命令号、起止时序、时长算术、天窗编号唯一性与表头元数据",
   "type": "module",
   "main": "lib/index.mjs",
