@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Railway work window check",
-    "description": "List, in one pass, every row and column of a railway work-window register that does not add up — the verdict stays with the reviewer."
+    "description": "List, in one pass, every row and column of a railway work-window register that does not add up — the verdict stays with the reviewer.",
+    "detail": "docs/MARKET-en.md"
   }
 }
